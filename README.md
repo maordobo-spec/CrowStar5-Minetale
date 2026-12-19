@@ -15,6 +15,10 @@ The included `Become_Hytale_1.0.0.modrinth.json` preserves the original MRPACK f
 ./gradlew build
 ```
 
+## Download
+
+Releases are published automatically for version tags.
+
 ## Run
 
 ```bash
