@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "minetale",
+	"version": "0.5.23a",
+	"name": "Minetale",
+	"description": "Adding Hytale to Minecraft",
+	"authors": [
+		"SMHerobrine"
+	],
+	"contact": {
+		"homepage": "https://discord.gg/QtcjrEXKDs",
+		"sources": "https://github.com/SMHerobrine/Minetale"
+	},
+	"license": "MIT",
+	"icon": "assets/minetale/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.smherobrine.minetale.Minetale"
+		],
+		"client": [
+			"com.smherobrine.minetale.client.MinetaleClient"
+		],
+		"fabric-datagen": [
+			"com.smherobrine.minetale.client.MinetaleDataGenerator"
+		]
+	},
+	"mixins": [
+		"minetale.mixins.json",
+		{
+			"config": "minetale.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"geckolib": "*"
+	}
+}

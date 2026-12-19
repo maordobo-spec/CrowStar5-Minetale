@@ -1,6 +1,8 @@
 # CrowStar5-Minetale
 
-A NeoForge mod template for Minecraft 1.21.1.
+A unified NeoForge 1.21.1 mod combining CrowStar5-Minetale content and Hytale Model Loader support.
+
+The included `Become_Hytale_1.0.0.modrinth.json` preserves the original MRPACK file manifest.
 
 ## Requirements
 
